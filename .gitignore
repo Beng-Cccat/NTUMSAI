@@ -1,0 +1,6 @@
+/AI6132 Generative AI/Project/sdxl_full_analysis/
+pics/
+*.md
+!README.md
+/AI6127 Natural Language Processing/Project/code/Models/
+__pycache__/
